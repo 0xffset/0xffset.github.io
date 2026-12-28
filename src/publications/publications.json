@@ -1,0 +1,18 @@
+[
+  {
+    "id": "zhang-elliptic-curve-discrete-logarithms",
+    "date": "2026-12-22",
+    "title": {
+      "es": "Optimizaciones, refinamientos y verificaciones del preprint Elliptic Curve Discrete Logarithms in L[1/2] Time (K. Zhang, 16-dic-2026)",
+      "en": "Optimizations, refinements and checks of the preprint Elliptic Curve Discrete Logarithms in L[1/2] Time (K. Zhang, 16 Dec 2026)"
+    },
+    "authors": ["Rogger García Díaz"],
+    "venue": "Hexagon · hexagon:2612.06020v1",
+    "links": {
+      "paper": "https://hexagonmath.org/2612.06020v1",
+      "pdf": "https://hexagonmath.org/pdf/2612.06020v1",
+      "bibtex": "https://hexagonmath.org/api/bibtex/2612.06020v1"
+    },
+    "generateBibtex": false
+  }
+]
