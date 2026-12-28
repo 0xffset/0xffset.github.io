@@ -1,0 +1,73 @@
+.experiment .fr {
+    padding: 18px 0;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+.experiment svg {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+}
+.experiment text {
+    fill: var(--dim);
+    text-anchor: middle;
+    font-size: 17px;
+}
+.experiment .axes {
+    stroke: var(--ln);
+    fill: none;
+}
+.experiment .exact,
+.experiment .approx {
+    stroke: var(--fg);
+    stroke-width: 2;
+    fill: none;
+    stroke-linejoin: round;
+}
+.experiment .approx {
+    stroke: var(--ac);
+}
+.experiment .trap {
+    fill: var(--ac);
+    fill-opacity: 0.16;
+    stroke: var(--ac);
+}
+.experiment label,
+.experiment .presets {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 16px;
+}
+.experiment input {
+    width: 45%;
+    accent-color: var(--ac);
+    cursor: pointer;
+}
+.experiment output {
+    min-width: 44px;
+    color: var(--ac);
+}
+.experiment .presets {
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+.experiment button {
+    background: transparent;
+    color: var(--dim);
+    font: inherit;
+    border: 0;
+    border-bottom: 1px solid var(--ln);
+    cursor: pointer;
+    padding: 2px;
+}
+.experiment button[aria-pressed="true"],
+.experiment button:hover {
+    color: var(--ac);
+    border-color: currentColor;
+}
+.experiment .result {
+    font-size: 16px;
+    margin-top: 8px;
+}
