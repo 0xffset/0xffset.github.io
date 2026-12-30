@@ -1,6 +1,6 @@
 import { useState } from "react";
-import type { Lang } from "./latex";
-import { circuit, sample } from "./circuit";
+import type { Lang } from "../latex";
+import { circuit, sample } from "./helpers/circuit";
 
 export default function Quantum({ lang }: { lang: Lang }) {
   const es = lang === "es";

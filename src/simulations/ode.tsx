@@ -1,5 +1,5 @@
 import { useState, type PointerEvent } from "react";
-import type { Lang } from "./latex";
+import type { Lang } from "./../latex";
 
 const X = (x: number) => 320 + 72 * x;
 const Y = (y: number) => 224 - 64 * y;

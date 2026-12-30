@@ -3,10 +3,10 @@ import type { Lang } from "./latex";
 import { About, CvMid, Education, News, Teaching } from "./Cv";
 import { PostList, PostView, Notes, Latest, Publications } from "./Reader";
 
-import Lorenz from "./Lorenz";
-import Life from "./Life";
-import Quantum from "./Quantum";
-import Ode from "./Ode";
+import Lorenz from "./simulations/Lorenz";
+import Life from "./simulations/life";
+import Quantum from "./simulations/quantum";
+import Ode from "./simulations/Ode";
 import { Trapezoids, Fourier, Logistic } from "./Experiments";
 
 const useHash = () => {
@@ -194,14 +194,14 @@ export default function App() {
       )}
       <footer>
         <div className="footer-copyright">
-          © {new Date().getFullYear()} - <strong className="wordmark-footer">0x</strong>ffset
+          © {new Date().getFullYear()} -{" "}
+          <strong className="wordmark-footer">0x</strong>ffset
         </div>
         <span className="en">Last update December 2026</span>
         <a href="#/" onClick={() => window.scrollTo(0, 0)}>
           ↑ {lang === "es" ? "Inicio" : "Home"}
         </a>
       </footer>
-
     </main>
   );
 }
