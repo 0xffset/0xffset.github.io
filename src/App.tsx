@@ -3,11 +3,12 @@ import type { Lang } from "./latex";
 import { About, CvMid, Education, News, Teaching } from "./Cv";
 import { PostList, PostView, Notes, Latest, Publications } from "./Reader";
 
-import Lorenz from "./simulations/Lorenz";
+import Lorenz from "./simulations/lorenz";
 import Life from "./simulations/life";
 import Quantum from "./simulations/quantum";
-import Ode from "./simulations/Ode";
+import Ode from "./simulations/ode";
 import { Trapezoids, Fourier, Logistic } from "./Experiments";
+import TornelliSharkAlgorithm from "./simulations/TornelliSharksAlgorithm";
 
 const useHash = () => {
   const get = () => {
@@ -73,6 +74,13 @@ function Simulations({ lang }: { lang: Lang }) {
         ? "Mapa logístico · Del equilibrio al caos"
         : "Logistic map · From equilibrium to chaos",
       view: <Logistic lang={lang} />,
+    },
+    {
+      slug: "tornelli-sharks-algorithm",
+      title: es
+        ? "Algoritmo Tornelli-Sharks"
+        : "Tornelli-Sharks Algorithm",
+      view: <TornelliSharkAlgorithm lang={lang} />,
     },
   ];
   return (
